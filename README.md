@@ -243,3 +243,13 @@ Ideas for a v2, roughly in order of how much value they'd add:
   want an even more cinematic replay.
 - **Mission templates** ("Deep Work — 90 min", "Quick Sprint — 25 min") to skip the form for
   recurring mission types.
+
+## Screenshots
+
+The screenshots below show the current StudyVerse dashboard and Focus Lab timer interface.
+
+> Screenshots were supplied for this release, but still need to be added to `docs/screenshots/` in the repository before image embeds can be enabled here.
+
+## Release
+
+See [GitHub Releases](https://github.com/divyanshujuneja19-dotcom/studyverse-extension/releases) for versioned downloads and release notes.
