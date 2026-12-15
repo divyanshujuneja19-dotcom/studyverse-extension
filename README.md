@@ -1,5 +1,16 @@
 # StudyVerse — Distraction Replay
 
+> **Current build: v1.2.4** — a Manifest V3 Chrome extension for focus missions, distraction replay, project-based study sessions, planning, and study analytics.
+
+## Current feature set
+
+- **Focus missions and Distraction Replay:** track browsing activity during a mission, classify sites, calculate focus, and replay the attention timeline.
+- **Focus Lab:** project/sub-project organization, strict and flexible timers, continuous work/break cycles, daily to-dos, D-Day tracking, and session corrections.
+- **Study analytics:** day/week/month/year/custom-period reports, heatmaps, patterns, streaks, category summaries, and rank progression.
+- **Planning and motivation:** daily planner, achievements, category leaderboards, and study-presence features.
+- **Companion and cloud features:** optional companion experiences and backend-connected sync/social features where configured. Core extension features remain usable offline.
+
+
 > **v1.1 — backend-powered features.** Pair the extension with `studyverse-backend` (see its README) to get:
 > **Flashcards** (spaced repetition + AI card generation from your notes), **Planner** (tasks → deadline-aware
 > day-by-day study plan), **Leaderboard** (friends' focused minutes, streaks), **Cloud** (one-click backup/restore
@@ -20,7 +31,7 @@
 > `dashboard/focusViews.js`, `dashboard/focuslab.css`; `background.js`, `offscreen.js`, `shared/api.js`, `utils/storage.js` extended.
 > Design rules: rank / stats / achievements are *derived* from the session log (so re-assigning a session or resetting stats can never
 > desync them); `background.js` is the only writer of Focus Lab state; strict sessions can't be paused or ended early
-> (forfeiting costs rank). Run the logic tests with `node --test tests/focusLab.test.mjs`.
+> (forfeiting costs rank). Run the logic tests with `npm test` (equivalent to `node --test tests/*.test.mjs`).
 
 A Chrome extension (Manifest V3, vanilla HTML/CSS/JS — no frameworks, no build step) that turns
 browsing into **missions**. Start a mission with a name, a goal, and an expected duration; browse
