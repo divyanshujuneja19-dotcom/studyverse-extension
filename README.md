@@ -62,13 +62,15 @@ animated, chronological walk through exactly how your attention moved, site by s
    not by copying them).
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode** (top-right toggle).
-4. Click **Load unpacked** and select the `mission-control` folder (the one containing
+4. Click **Load unpacked** and select the `studyverse-extension` project folder (the one containing
    `manifest.json`).
 5. Pin the extension (puzzle-piece icon in the toolbar → pin StudyVerse) for one-click access
    to the popup.
 
-No host permissions are required — StudyVerse only ever reads the tab metadata Chrome already
-exposes through the `tabs` permission (URL, title, active state), never page content.
+The manifest requests the `tabs`, `storage`, `alarms`, `notifications`, `offscreen`, and
+`webNavigation` permissions, plus `<all_urls>` host access for its browser-wide features. StudyVerse
+uses tab metadata (such as URL, title, and active state) to track focus; it does not read page text
+or inspect page content.
 
 ## How the pieces fit together
 
